@@ -1,0 +1,24 @@
+# Credentials (never commit real Wi-Fi or Blynk secrets)
+smart_plant_monitor/secrets.h
+
+# Build artifacts
+build/
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.bin
+*.elf
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+
+# Editors / OS
+.vscode/
+.idea/
+.pio/
+.DS_Store
+Thumbs.db
